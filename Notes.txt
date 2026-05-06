@@ -1,0 +1,3 @@
+Tourner moins fort
+Texture WPO un peu trop contrastée
+Ajoute une texture pour contrôler l'opacitée
